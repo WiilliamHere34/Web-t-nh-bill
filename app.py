@@ -72,7 +72,7 @@ MENU = [
         "category": "Đồ ăn",
         "price": 20000,
         "image": "xuc_xich_chien.jpg",
-        "image_url": "https://images.unsplash.com/photo-1558030006-450675393462?w=700"
+        "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD_lwK97uqsPqwemYHsggIWGiCKHSoLlfqpc1o2lhMAE06WOVvwDrCtR8&s=10"
     },
     {
         "id": "M006",
