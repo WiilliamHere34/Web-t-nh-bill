@@ -80,7 +80,7 @@ MENU = [
         "category": "Đồ ăn",
         "price": 40000,
         "image": "mi_tron.jpg",
-        "image_url": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700"
+        "image_url": "https://tinhnguyen.com.vn/Data/Sites/1/media/b%C3%A0i-vi%E1%BA%BFt/b%C3%ACa-23/thumbmi.jpg"
     },
     {
         "id": "M007",
