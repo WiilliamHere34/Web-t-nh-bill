@@ -1,5 +1,4 @@
-    # BĂNG RÔN CHÀO MỪNG
-    st.markdown("""
+st.markdown("""
     <div class="marquee-container">
         <div class="marquee-text">
             🎉 CHÀO MỪNG ĐẾN VỚI QUÁN ĂN CỦA CHÚNG TÔI 🎉
