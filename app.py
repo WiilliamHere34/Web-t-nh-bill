@@ -1,3 +1,13 @@
+    # BĂNG RÔN CHÀO MỪNG
+    st.markdown("""
+    <div class="marquee-container">
+        <div class="marquee-text">
+            🎉 CHÀO MỪNG ĐẾN VỚI QUÁN ĂN CỦA CHÚNG TÔI 🎉
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            🍟 CHÚC QUÝ KHÁCH CÓ MỘT BỮA ĂN NGON MIỆNG 🍟
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
 import streamlit as st
 import json
 import uuid
