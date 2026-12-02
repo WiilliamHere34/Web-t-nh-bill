@@ -39,7 +39,7 @@ MENU = [
         "category": "Đồ ăn",
         "price": 25000,
         "image": "banh_trang_tron.jpg",
-        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700"
+        "image_url": "https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2023/10/cach-lam-banh-trang-tron-thumb.jpg"
     },
     {
         "id": "M002",
