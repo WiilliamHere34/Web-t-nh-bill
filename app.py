@@ -1,3 +1,4 @@
+
 import streamlit as st
 import json
 import uuid
@@ -39,7 +40,7 @@ MENU = [
         "category": "Đồ ăn",
         "price": 25000,
         "image": "banh_trang_tron.jpg",
-        "image_url": "https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2023/10/cach-lam-banh-trang-tron-thumb.jpg"
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700"
     },
     {
         "id": "M002",
@@ -196,36 +197,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-/* BĂNG RÔN CHẠY NGANG */
-
-.marquee-container {
-    width: 100%;
-    overflow: hidden;
-    white-space: nowrap;
-    background: linear-gradient(90deg, #ff4500, #ff9f43, #ff4500);
-    border-radius: 12px;
-    padding: 13px 0;
-    margin: 15px 0;
-    box-shadow: 0 4px 15px rgba(255,100,0,0.3);
-}
-
-.marquee-text {
-    display: inline-block;
-    padding-left: 100%;
-    color: white;
-    font-size: 20px;
-    font-weight: bold;
-    animation: marquee 12s linear infinite;
-}
-
-@keyframes marquee {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-100%);
-    }
-}
 
 # =====================================================
 # PHẦN 7: MENU ĐIỀU HƯỚNG
@@ -248,30 +219,12 @@ page = st.sidebar.radio(
 
 if page == "🛒 Thực đơn":
 
-    
-# BĂNG RÔN CHÀO MỪNG
-st.markdown("""
-<div class="marquee-container">
-    <div class="marquee-text">
-        🎉 CHÀO MỪNG ĐẾN VỚI QUÁN ĂN CỦA CHÚNG TÔI 🎉
-        &nbsp;&nbsp;&nbsp;
-        🍟 CHÚC QUÝ KHÁCH ĂN NGON MIỆNG 🍟
-        &nbsp;&nbsp;&nbsp;
-        ❤️ CẢM ƠN QUÝ KHÁCH ĐÃ GHÉ THĂM ❤️
+    st.markdown(f"""
+    <div class="main-title">
+        <h1>🍟 {RESTAURANT_NAME}</h1>
+        <p>Ăn ngon mỗi ngày - Giá cả hợp lý</p>
     </div>
-</div>
-""", unsafe_allow_html=True)
-
-# HÌNH ẢNH BANNER
-banner_path = IMAGE_DIR / "banner_chao_mung_quan_an.png"
-
-if banner_path.exists():
-    st.image(
-        str(banner_path),
-        use_container_width=True
-    )
-else:
-    st.warning("Bạn chưa thêm hình ảnh banner vào thư mục assets/images.")
+    """, unsafe_allow_html=True)
 
     st.subheader("🍽️ DANH SÁCH MÓN ĂN")
 
@@ -516,102 +469,6 @@ else:
             mime="text/plain"
         )
 
-# =====================================================
-# HIỆU ỨNG PHÁO BÔNG KHI MỞ WEBSITE
-# =====================================================
-
-if "fireworks_shown" not in st.session_state:
-    st.session_state.fireworks_shown = False
-
-if not st.session_state.fireworks_shown:
-
-    components.html("""
-    <div style="width:100%; height:180px; overflow:hidden;">
-        <canvas id="fireworks"
-            style="width:100%; height:180px;
-            background:transparent;">
-        </canvas>
-    </div>
-
-    <script>
-    const canvas = document.getElementById("fireworks");
-    const ctx = canvas.getContext("2d");
-
-    canvas.width = canvas.clientWidth * 2;
-    canvas.height = 360;
-
-    let particles = [];
-    let start = Date.now();
-
-    function createFirework() {
-        const x = Math.random() * canvas.width;
-        const y = Math.random() * 220 + 30;
-        const colors = [
-            "#ff4500", "#ffd700",
-            "#ff69b4", "#00e5ff",
-            "#ffffff"
-        ];
-
-        const color = colors[
-            Math.floor(Math.random() * colors.length)
-        ];
-
-        for (let i = 0; i < 45; i++) {
-            const angle = Math.PI * 2 * i / 45;
-            const speed = Math.random() * 4 + 1;
-
-            particles.push({
-                x: x,
-                y: y,
-                vx: Math.cos(angle) * speed,
-                vy: Math.sin(angle) * speed,
-                life: 1,
-                color: color
-            });
-        }
-    }
-
-    function animate() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-        if (Date.now() - start < 4500) {
-            if (Math.random() < 0.07) {
-                createFirework();
-            }
-        }
-
-        particles.forEach((p, index) => {
-            p.x += p.vx;
-            p.y += p.vy;
-            p.vy += 0.025;
-            p.life -= 0.012;
-
-            ctx.globalAlpha = Math.max(0, p.life);
-            ctx.fillStyle = p.color;
-            ctx.beginPath();
-            ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
-            ctx.fill();
-
-            if (p.life <= 0) {
-                particles.splice(index, 1);
-            }
-        });
-
-        ctx.globalAlpha = 1;
-
-        if (Date.now() - start < 5200 ||
-            particles.length > 0) {
-            requestAnimationFrame(animate);
-        } else {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-        }
-    }
-
-    animate();
-    </script>
-    """, height=185)
-
-    st.session_state.fireworks_shown = True
 
 # =====================================================
 # PHẦN 12: LỊCH SỬ HÓA ĐƠN
