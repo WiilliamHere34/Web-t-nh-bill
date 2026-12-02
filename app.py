@@ -1,12 +1,3 @@
-st.markdown("""
-    <div class="marquee-container">
-        <div class="marquee-text">
-            🎉 CHÀO MỪNG ĐẾN VỚI QUÁN ĂN CỦA CHÚNG TÔI 🎉
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-            🍟 CHÚC QUÝ KHÁCH CÓ MỘT BỮA ĂN NGON MIỆNG 🍟
-        </div>
-    </div>
-    """, unsafe_allow_html=True)
 import streamlit as st
 import json
 import uuid
@@ -227,13 +218,16 @@ page = st.sidebar.radio(
 
 if page == "🛒 Thực đơn":
 
-    st.markdown(f"""
-    <div class="main-title">
-        <h1>🍟 {RESTAURANT_NAME}</h1>
-        <p>Ăn ngon mỗi ngày - Giá cả hợp lý</p>
+    
+    st.markdown("""
+    <div class="marquee-container">
+        <div class="marquee-text">
+            🎉 CHÀO MỪNG ĐẾN VỚI QUÁN ĂN CỦA CHÚNG TÔI 🎉
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            🍟 CHÚC QUÝ KHÁCH CÓ MỘT BỮA ĂN NGON MIỆNG 🍟
+        </div>
     </div>
     """, unsafe_allow_html=True)
-
     st.subheader("🍽️ DANH SÁCH MÓN ĂN")
 
     search = st.text_input(
