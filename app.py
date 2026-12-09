@@ -100,15 +100,15 @@ def init_database():
 
     if count == 0:
         sample_menu = [
-            ("Bánh tráng trộn", 25000, 12000, "Đồ ăn", "", 50, 1),
-            ("Tokbokki", 35000, 18000, "Đồ ăn", "", 40, 1),
-            ("Khoai tây chiên", 30000, 13000, "Đồ ăn", "", 50, 1),
-            ("Gà viên chiên", 35000, 19000, "Đồ ăn", "", 40, 1),
-            ("Xúc xích chiên", 20000, 10000, "Đồ ăn", "", 50, 1),
-            ("Mì trộn", 40000, 21000, "Đồ ăn", "", 30, 1),
-            ("Trà đào", 25000, 9000, "Nước uống", "", 50, 1),
-            ("Trà sữa trân châu", 30000, 12000, "Nước uống", "", 50, 1),
-            ("Nước suối", 10000, 4000, "Nước uống", "", 50, 1)
+            ("Bánh tráng trộn", 25000, 12000, "Đồ ăn", "https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2023/10/cach-lam-banh-trang-tron-thumb.jpg", 50, 1),
+            ("Tokbokki", 35000, 18000, "Đồ ăn", "https://storage.googleapis.com/onelife-public/blog.onelife.vn/2023/09/ed2d55a6-1.png", 40, 1),
+            ("Khoai tây chiên", 30000, 13000, "Đồ ăn", "https://file.hstatic.net/200000700229/article/chien-khoai-tay-bang-noi-chien-khong-dau-thumb_924cdf6af0fe41eeba255eb227e58ad5.jpg", 50, 1),
+            ("Gà viên chiên", 35000, 19000, "Đồ ăn", "https://nguyenhafood.vn/uploads/files/ga-chien-gion-cp%20%285%29.png", 40, 1),
+            ("Xúc xích chiên", 20000, 10000, "Đồ ăn", "https://cdn-media.sforum.vn/storage/app/media/wp-content/uploads/2023/09/cach-nuong-xuc-xich.jpg", 50, 1),
+            ("Mì trộn", 40000, 21000, "Đồ ăn", "https://tamlong.com.vn/wp-content/uploads/khoa-hoc-lam-mi-tron-truyen-thong-de-kinh-doanh-tphcm-1.jpg", 30, 1),
+            ("Trà đào", 25000, 9000, "Nước uống", "https://vivastarcoffee.com/pb/api/files/products/enat9012zkpuw6x/tra_dao_chanh_sa_5_t8flicvxha.jpg", 50, 1),
+            ("Trà sữa trân châu", 30000, 12000, "Nước uống", "https://bizweb.dktcdn.net/100/004/714/files/tra-sua-truyen-thong-58979725-ec2a-4f3e-9cb7-163ce294ad85.jpg?v=1631783303457", 50, 1),
+            ("Nước suối", 10000, 4000, "Nước uống", "https://product.hstatic.net/200000534989/product/dsc08282-enhanced-nr_1_6b28545be8384dff9fa6e786214a2ed1_master.jpg", 50, 1)
         ]
 
         cur.executemany("""
